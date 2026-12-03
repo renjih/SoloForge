@@ -169,6 +169,7 @@ Planned for v0.2:
 - Prompt slimming for scheduled tasks and a monthly load test.
 - SoloForge maintaining itself with its own dispatcher and merge bot.
 - More stack templates.
+- Exploring: a decision room for complex calls. An optional remote MCP tool convenes several models with assigned roles (proposer, skeptic, auditor, chair). They answer blind, review each other, and return a decision memo with the conclusion, the dissent, and the questions left for you. It starts on demand, files the memo as a decision card on the board, and runs under a hard spending cap.
 
 ## Contributing
 
